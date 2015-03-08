@@ -12,6 +12,6 @@ Game screen from 2015-03-02, characters are displayed with a rectangle and a cir
 ___
 ![third](images/init-08032015.jpg)
 
-Game screen from 2015-03-08, the red dot is the first item to appeal : it represents a :bomb: which has just been dropped by the Bomber Player ! It disappears after a while and the player is able to plant another one.
+Game screen from 2015-03-08, the red dot is the first item to appear : it represents a :bomb: which has just been dropped by the Bomber Player ! It disappears after a while and the player is able to plant another one.
 
 ___
