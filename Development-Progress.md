@@ -15,3 +15,8 @@ ___
 Game screen from 2015-03-08, the red dot is the first item to appear : it represents a :bomb: which has just been dropped by the Bomber Player ! It disappears after a while and the player is able to plant another one.
 
 ___
+![fourth](images/15032015.jpg)
+
+Game screen from 2015-03-15, magenta dots are Neutral Items : Gather. It has just been picked then used by the Player : that's why nearly everybody (cause they are all Bombers like player) are at the same place (It's not an area for the moment). It's getting good ! :space_invader:
+
+___
