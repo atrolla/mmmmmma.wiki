@@ -20,3 +20,8 @@ ___
 Game screen from 2015-03-15, magenta dots are Neutral Items : Gather. It has just been picked then used by the Player : that's why nearly everybody (cause they are all Bombers like player) are at the same place (It's not an area for the moment). It's getting good ! :space_invader:
 
 ___
+![menu](https://raw.githubusercontent.com/wiki/atrolla/mmmmmma/images/menu-22032015.jpg)
+
+Game screen from 2015-03-22 (00:30am), game name appears ! With 2 buttons, Play which redirects to the gaming screen, and Exit.
+
+___
