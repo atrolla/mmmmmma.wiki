@@ -25,3 +25,6 @@ ___
 Game screen from 2015-03-22 (00:30am), game name appears ! With 2 buttons, Play which redirects to the gaming screen, and Exit.
 
 ___
+![menu](https://raw.githubusercontent.com/wiki/atrolla/mmmmmma/images/09112015.jpg)
+
+Game screen from 2015-11-09 (6:30pm), every classes are playable ! Texturing POC is in progress. (thanks to @TheCopycat for fixing weird displaying bug)
